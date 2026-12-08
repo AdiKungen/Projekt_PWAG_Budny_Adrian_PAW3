@@ -24,7 +24,7 @@ Autoryzacja oparta o Firebase Auth oraz mechanizm strażników tras (`vue-router
 
 ## Kluczowe funkcjonalności
 
-* **Zarządzanie asortymentem (`CRUD`):** Dodawanie, edycja i usuwanie pozycji magazynowych (nazwa, model, kategoria, cena, ilość, stan techniczny, uwagi).
+* **Zarządzanie asortymentem (CRUD):** Dodawanie, edycja i usuwanie pozycji magazynowych (nazwa, model, kategoria, cena, ilość, stan techniczny, uwagi).
 * **Klasyfikacja zasobów:** Samodzielne definiowanie kategorii sprzętu oraz źródeł zaopatrzenia.
 * **Odnośniki do dokumentacji:** Możliwość podpięcia bezpośredniego linku URL do faktury lub karty gwarancyjnej przy każdym przedmiocie.
 * **Kontrola dostępu (RBAC):**
